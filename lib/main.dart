@@ -32,14 +32,11 @@ class MyApp extends StatelessWidget {
       ],
     );
 
-    return MaterialApp(
-      title: 'My Portfolio',
+     return MaterialApp(
+      title: 'Professional Portfolio',
       theme: ThemeData(
         primarySwatch: Colors.blue,
         useMaterial3: true,
-        appBarTheme: const AppBarTheme(
-          centerTitle: true,
-          elevation: 4,
         ),
       ),
       home: PortfolioScreen(data: portfolioData),
