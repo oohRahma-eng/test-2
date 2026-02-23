@@ -13,9 +13,9 @@ class MyApp extends StatelessWidget {
   Widget build(BuildContext context) {
     // Create your portfolio data
     final portfolioData = PortfolioData(
-      name: 'RAMATU ZAKARI MOHAMMED', // Change this to your name
-      title: '300 Level IT in EDUCATION Student', // Change your title
-      bio: 'I am a passionate IT in EDUCATION student with interest in mobile app development. Currently learning Flutter to build beautiful cross-platform applications.', // Change your bio
+      name: 'RAMATU ZAKARI MOHAMMED',
+      title: '300 Level IT in EDUCATION Student',
+      bio: 'I am a passionate IT in EDUCATION student with interest in mobile app development. Currently learning Flutter to build beautiful cross-platform applications.',
       skills: ['Flutter', 'Dart', 'Firebase', 'Git', 'REST APIs', 'UI/UX Design'],
       education: [
         Education(
@@ -23,21 +23,14 @@ class MyApp extends StatelessWidget {
           degree: 'BSc. Computer Science',
           year: '2023-Present',
         ),
-        // Add more education if needed
-        // Education(
-        //   institution: 'Your High School',
-        //   degree: 'High School Diploma',
-        //   year: '2019-2023',
-        // ),
       ],
     );
 
-     return MaterialApp(
+    return MaterialApp(
       title: 'Professional Portfolio',
       theme: ThemeData(
         primarySwatch: Colors.blue,
         useMaterial3: true,
-        ),
       ),
       home: PortfolioScreen(data: portfolioData),
       debugShowCheckedModeBanner: false,

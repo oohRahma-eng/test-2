@@ -43,7 +43,7 @@ class EducationSection extends StatelessWidget {
               ],
             ),
           ),
-        )).toList(),
+        )),
       ],
     );
   }
